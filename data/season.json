@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "season": 2026,
-  "updatedAt": "2026-11-29T21:27:37.583Z",
+  "updatedAt": "2026-11-30T02:57:05.614Z",
   "source": "ESPN",
   "regularComplete": false,
-  "completedRegularGames": 174,
+  "completedRegularGames": 177,
   "complete": false,
   "teamRecords": [
     {
@@ -67,7 +67,7 @@
       "id": "17",
       "name": "New England Patriots",
       "conference": "AFC",
-      "wins": 5,
+      "wins": 6,
       "losses": 5,
       "ties": 0
     },
@@ -112,16 +112,16 @@
       "ties": 0
     },
     {
-      "id": "24",
-      "name": "Los Angeles Chargers",
+      "id": "15",
+      "name": "Miami Dolphins",
       "conference": "AFC",
       "wins": 1,
-      "losses": 9,
+      "losses": 10,
       "ties": 0
     },
     {
-      "id": "15",
-      "name": "Miami Dolphins",
+      "id": "24",
+      "name": "Los Angeles Chargers",
       "conference": "AFC",
       "wins": 1,
       "losses": 10,
@@ -139,7 +139,7 @@
       "id": "25",
       "name": "San Francisco 49ers",
       "conference": "NFC",
-      "wins": 9,
+      "wins": 10,
       "losses": 1,
       "ties": 0
     },
@@ -184,16 +184,16 @@
       "ties": 0
     },
     {
-      "id": "26",
-      "name": "Seattle Seahawks",
+      "id": "9",
+      "name": "Green Bay Packers",
       "conference": "NFC",
       "wins": 6,
-      "losses": 4,
+      "losses": 5,
       "ties": 0
     },
     {
-      "id": "9",
-      "name": "Green Bay Packers",
+      "id": "26",
+      "name": "Seattle Seahawks",
       "conference": "NFC",
       "wins": 6,
       "losses": 5,
@@ -211,7 +211,7 @@
       "id": "28",
       "name": "Washington Commanders",
       "conference": "NFC",
-      "wins": 4,
+      "wins": 5,
       "losses": 5,
       "ties": 1
     },
@@ -248,19 +248,19 @@
       "ties": 0
     },
     {
-      "id": "22",
-      "name": "Arizona Cardinals",
+      "id": "18",
+      "name": "New Orleans Saints",
       "conference": "NFC",
       "wins": 3,
       "losses": 8,
       "ties": 0
     },
     {
-      "id": "18",
-      "name": "New Orleans Saints",
+      "id": "22",
+      "name": "Arizona Cardinals",
       "conference": "NFC",
       "wins": 3,
-      "losses": 8,
+      "losses": 9,
       "ties": 0
     }
   ],
@@ -2906,12 +2906,12 @@
         "round": 0,
         "home": "Los Angeles Chargers",
         "away": "New England Patriots",
-        "completed": false,
-        "state": "in",
-        "detail": "8:14 - 1st",
-        "homeScore": 0,
-        "awayScore": 0,
-        "winner": null
+        "completed": true,
+        "state": "post",
+        "detail": "Final",
+        "homeScore": 10,
+        "awayScore": 35,
+        "winner": "New England Patriots"
       },
       {
         "id": "401873091",
@@ -2921,12 +2921,12 @@
         "round": 0,
         "home": "San Francisco 49ers",
         "away": "Seattle Seahawks",
-        "completed": false,
-        "state": "in",
-        "detail": "14:22 - 1st",
-        "homeScore": 0,
-        "awayScore": 0,
-        "winner": null
+        "completed": true,
+        "state": "post",
+        "detail": "Final",
+        "homeScore": 20,
+        "awayScore": 17,
+        "winner": "San Francisco 49ers"
       },
       {
         "id": "401873092",
@@ -2936,12 +2936,12 @@
         "round": 0,
         "home": "Arizona Cardinals",
         "away": "Washington Commanders",
-        "completed": false,
-        "state": "in",
-        "detail": "14:50 - 1st",
-        "homeScore": 0,
-        "awayScore": 0,
-        "winner": null
+        "completed": true,
+        "state": "post",
+        "detail": "Final",
+        "homeScore": 17,
+        "awayScore": 27,
+        "winner": "Washington Commanders"
       },
       {
         "id": "401873086",
@@ -2952,10 +2952,10 @@
         "home": "Cleveland Browns",
         "away": "Las Vegas Raiders",
         "completed": false,
-        "state": "pre",
-        "detail": "11/29 - 8:20 PM EST",
-        "homeScore": 0,
-        "awayScore": 0,
+        "state": "in",
+        "detail": "Halftime",
+        "homeScore": 10,
+        "awayScore": 3,
         "winner": null
       },
       {
