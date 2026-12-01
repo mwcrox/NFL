@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "season": 2026,
-  "updatedAt": "2026-12-01T04:13:42.033Z",
+  "updatedAt": "2026-12-01T23:11:13.722Z",
   "source": "ESPN",
   "regularComplete": false,
-  "completedRegularGames": 178,
+  "completedRegularGames": 179,
   "complete": false,
   "teamRecords": [
     {
@@ -184,6 +184,14 @@
       "ties": 0
     },
     {
+      "id": "29",
+      "name": "Carolina Panthers",
+      "conference": "NFC",
+      "wins": 6,
+      "losses": 5,
+      "ties": 0
+    },
+    {
       "id": "9",
       "name": "Green Bay Packers",
       "conference": "NFC",
@@ -196,14 +204,6 @@
       "name": "Seattle Seahawks",
       "conference": "NFC",
       "wins": 6,
-      "losses": 5,
-      "ties": 0
-    },
-    {
-      "id": "29",
-      "name": "Carolina Panthers",
-      "conference": "NFC",
-      "wins": 5,
       "losses": 5,
       "ties": 0
     },
@@ -236,7 +236,7 @@
       "name": "Tampa Bay Buccaneers",
       "conference": "NFC",
       "wins": 3,
-      "losses": 7,
+      "losses": 8,
       "ties": 0
     },
     {
@@ -2966,12 +2966,12 @@
         "round": 0,
         "home": "Tampa Bay Buccaneers",
         "away": "Carolina Panthers",
-        "completed": false,
-        "state": "in",
-        "detail": "1:14 - 4th",
+        "completed": true,
+        "state": "post",
+        "detail": "Final",
         "homeScore": 20,
         "awayScore": 38,
-        "winner": null
+        "winner": "Carolina Panthers"
       }
     ],
     "Week 13": [
@@ -3323,6 +3323,21 @@
         "winner": null
       },
       {
+        "id": "401873119",
+        "date": "2026-12-13T18:00Z",
+        "phase": 2,
+        "week": 14,
+        "round": 0,
+        "home": "Cincinnati Bengals",
+        "away": "Kansas City Chiefs",
+        "completed": false,
+        "state": "pre",
+        "detail": "12/13 - 1:00 PM EST",
+        "homeScore": 0,
+        "awayScore": 0,
+        "winner": null
+      },
+      {
         "id": "401873118",
         "date": "2026-12-13T21:05Z",
         "phase": 2,
@@ -3333,21 +3348,6 @@
         "completed": false,
         "state": "pre",
         "detail": "12/13 - 4:05 PM EST",
-        "homeScore": 0,
-        "awayScore": 0,
-        "winner": null
-      },
-      {
-        "id": "401873119",
-        "date": "2026-12-13T21:25Z",
-        "phase": 2,
-        "week": 14,
-        "round": 0,
-        "home": "Cincinnati Bengals",
-        "away": "Kansas City Chiefs",
-        "completed": false,
-        "state": "pre",
-        "detail": "12/13 - 4:25 PM EST",
         "homeScore": 0,
         "awayScore": 0,
         "winner": null
