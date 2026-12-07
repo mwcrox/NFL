@@ -1,18 +1,42 @@
 {
   "schemaVersion": 1,
   "season": 2026,
-  "updatedAt": "2026-12-06T17:51:01.102Z",
+  "updatedAt": "2026-12-07T00:11:29.761Z",
   "source": "ESPN",
   "regularComplete": false,
-  "completedRegularGames": 180,
+  "completedRegularGames": 189,
   "complete": false,
   "teamRecords": [
+    {
+      "id": "24",
+      "name": "Los Angeles Chargers",
+      "conference": "AFC",
+      "wins": 1,
+      "losses": 11,
+      "ties": 0
+    },
+    {
+      "id": "15",
+      "name": "Miami Dolphins",
+      "conference": "AFC",
+      "wins": 1,
+      "losses": 11,
+      "ties": 0
+    },
     {
       "id": "2",
       "name": "Buffalo Bills",
       "conference": "AFC",
       "wins": 10,
       "losses": 1,
+      "ties": 0
+    },
+    {
+      "id": "7",
+      "name": "Denver Broncos",
+      "conference": "AFC",
+      "wins": 9,
+      "losses": 3,
       "ties": 0
     },
     {
@@ -28,7 +52,7 @@
       "name": "Jacksonville Jaguars",
       "conference": "AFC",
       "wins": 8,
-      "losses": 3,
+      "losses": 4,
       "ties": 0
     },
     {
@@ -36,15 +60,7 @@
       "name": "Cincinnati Bengals",
       "conference": "AFC",
       "wins": 8,
-      "losses": 3,
-      "ties": 0
-    },
-    {
-      "id": "7",
-      "name": "Denver Broncos",
-      "conference": "AFC",
-      "wins": 8,
-      "losses": 3,
+      "losses": 4,
       "ties": 0
     },
     {
@@ -56,16 +72,16 @@
       "ties": 0
     },
     {
-      "id": "17",
-      "name": "New England Patriots",
+      "id": "5",
+      "name": "Cleveland Browns",
       "conference": "AFC",
-      "wins": 6,
+      "wins": 7,
       "losses": 5,
       "ties": 0
     },
     {
-      "id": "5",
-      "name": "Cleveland Browns",
+      "id": "17",
+      "name": "New England Patriots",
       "conference": "AFC",
       "wins": 6,
       "losses": 5,
@@ -112,26 +128,10 @@
       "ties": 0
     },
     {
-      "id": "15",
-      "name": "Miami Dolphins",
-      "conference": "AFC",
-      "wins": 1,
-      "losses": 10,
-      "ties": 0
-    },
-    {
-      "id": "24",
-      "name": "Los Angeles Chargers",
-      "conference": "AFC",
-      "wins": 1,
-      "losses": 10,
-      "ties": 0
-    },
-    {
       "id": "10",
       "name": "Tennessee Titans",
       "conference": "AFC",
-      "wins": 1,
+      "wins": 2,
       "losses": 10,
       "ties": 0
     },
@@ -139,7 +139,7 @@
       "id": "25",
       "name": "San Francisco 49ers",
       "conference": "NFC",
-      "wins": 10,
+      "wins": 11,
       "losses": 1,
       "ties": 0
     },
@@ -147,7 +147,7 @@
       "id": "3",
       "name": "Chicago Bears",
       "conference": "NFC",
-      "wins": 9,
+      "wins": 10,
       "losses": 2,
       "ties": 0
     },
@@ -155,7 +155,7 @@
       "id": "8",
       "name": "Detroit Lions",
       "conference": "NFC",
-      "wins": 8,
+      "wins": 9,
       "losses": 3,
       "ties": 0
     },
@@ -172,7 +172,7 @@
       "name": "New York Giants",
       "conference": "NFC",
       "wins": 7,
-      "losses": 3,
+      "losses": 4,
       "ties": 1
     },
     {
@@ -184,16 +184,16 @@
       "ties": 0
     },
     {
-      "id": "29",
-      "name": "Carolina Panthers",
+      "id": "9",
+      "name": "Green Bay Packers",
       "conference": "NFC",
-      "wins": 6,
+      "wins": 7,
       "losses": 5,
       "ties": 0
     },
     {
-      "id": "9",
-      "name": "Green Bay Packers",
+      "id": "29",
+      "name": "Carolina Panthers",
       "conference": "NFC",
       "wins": 6,
       "losses": 5,
@@ -212,7 +212,7 @@
       "name": "Washington Commanders",
       "conference": "NFC",
       "wins": 5,
-      "losses": 5,
+      "losses": 6,
       "ties": 1
     },
     {
@@ -228,14 +228,14 @@
       "name": "Philadelphia Eagles",
       "conference": "NFC",
       "wins": 4,
-      "losses": 7,
+      "losses": 8,
       "ties": 0
     },
     {
       "id": "27",
       "name": "Tampa Bay Buccaneers",
       "conference": "NFC",
-      "wins": 3,
+      "wins": 4,
       "losses": 8,
       "ties": 0
     },
@@ -244,20 +244,20 @@
       "name": "Atlanta Falcons",
       "conference": "NFC",
       "wins": 3,
-      "losses": 8,
-      "ties": 0
-    },
-    {
-      "id": "18",
-      "name": "New Orleans Saints",
-      "conference": "NFC",
-      "wins": 3,
-      "losses": 8,
+      "losses": 9,
       "ties": 0
     },
     {
       "id": "22",
       "name": "Arizona Cardinals",
+      "conference": "NFC",
+      "wins": 4,
+      "losses": 9,
+      "ties": 0
+    },
+    {
+      "id": "18",
+      "name": "New Orleans Saints",
       "conference": "NFC",
       "wins": 3,
       "losses": 9,
@@ -2998,12 +2998,12 @@
         "round": 0,
         "home": "New York Giants",
         "away": "San Francisco 49ers",
-        "completed": false,
-        "state": "pre",
-        "detail": "12/6 - 1:00 PM EST",
-        "homeScore": 0,
-        "awayScore": 0,
-        "winner": null
+        "completed": true,
+        "state": "post",
+        "detail": "Final",
+        "homeScore": 23,
+        "awayScore": 33,
+        "winner": "San Francisco 49ers"
       },
       {
         "id": "401873097",
@@ -3013,12 +3013,12 @@
         "round": 0,
         "home": "Cleveland Browns",
         "away": "Cincinnati Bengals",
-        "completed": false,
-        "state": "pre",
-        "detail": "12/6 - 1:00 PM EST",
-        "homeScore": 0,
-        "awayScore": 0,
-        "winner": null
+        "completed": true,
+        "state": "post",
+        "detail": "Final",
+        "homeScore": 27,
+        "awayScore": 10,
+        "winner": "Cleveland Browns"
       },
       {
         "id": "401873098",
@@ -3028,12 +3028,12 @@
         "round": 0,
         "home": "Atlanta Falcons",
         "away": "Detroit Lions",
-        "completed": false,
-        "state": "pre",
-        "detail": "12/6 - 1:00 PM EST",
-        "homeScore": 0,
-        "awayScore": 0,
-        "winner": null
+        "completed": true,
+        "state": "post",
+        "detail": "Final",
+        "homeScore": 12,
+        "awayScore": 20,
+        "winner": "Detroit Lions"
       },
       {
         "id": "401873099",
@@ -3043,12 +3043,12 @@
         "round": 0,
         "home": "New Orleans Saints",
         "away": "Green Bay Packers",
-        "completed": false,
-        "state": "pre",
-        "detail": "12/6 - 1:00 PM EST",
-        "homeScore": 0,
-        "awayScore": 0,
-        "winner": null
+        "completed": true,
+        "state": "post",
+        "detail": "Final",
+        "homeScore": 20,
+        "awayScore": 33,
+        "winner": "Green Bay Packers"
       },
       {
         "id": "401873100",
@@ -3058,12 +3058,12 @@
         "round": 0,
         "home": "Chicago Bears",
         "away": "Jacksonville Jaguars",
-        "completed": false,
-        "state": "pre",
-        "detail": "12/6 - 1:00 PM EST",
-        "homeScore": 0,
-        "awayScore": 0,
-        "winner": null
+        "completed": true,
+        "state": "post",
+        "detail": "Final",
+        "homeScore": 27,
+        "awayScore": 9,
+        "winner": "Chicago Bears"
       },
       {
         "id": "401873101",
@@ -3073,12 +3073,12 @@
         "round": 0,
         "home": "Tampa Bay Buccaneers",
         "away": "Los Angeles Chargers",
-        "completed": false,
-        "state": "pre",
-        "detail": "12/6 - 1:00 PM EST",
-        "homeScore": 0,
-        "awayScore": 0,
-        "winner": null
+        "completed": true,
+        "state": "post",
+        "detail": "Final",
+        "homeScore": 20,
+        "awayScore": 12,
+        "winner": "Tampa Bay Buccaneers"
       },
       {
         "id": "401873102",
@@ -3088,12 +3088,12 @@
         "round": 0,
         "home": "Tennessee Titans",
         "away": "Washington Commanders",
-        "completed": false,
-        "state": "pre",
-        "detail": "12/6 - 1:00 PM EST",
-        "homeScore": 0,
-        "awayScore": 0,
-        "winner": null
+        "completed": true,
+        "state": "post",
+        "detail": "Final",
+        "homeScore": 27,
+        "awayScore": 20,
+        "winner": "Tennessee Titans"
       },
       {
         "id": "401873103",
@@ -3103,12 +3103,12 @@
         "round": 0,
         "home": "Denver Broncos",
         "away": "Miami Dolphins",
-        "completed": false,
-        "state": "pre",
-        "detail": "12/6 - 4:05 PM EST",
-        "homeScore": 0,
-        "awayScore": 0,
-        "winner": null
+        "completed": true,
+        "state": "post",
+        "detail": "Final",
+        "homeScore": 41,
+        "awayScore": 10,
+        "winner": "Denver Broncos"
       },
       {
         "id": "401873104",
@@ -3118,12 +3118,12 @@
         "round": 0,
         "home": "Arizona Cardinals",
         "away": "Philadelphia Eagles",
-        "completed": false,
-        "state": "pre",
-        "detail": "12/6 - 4:05 PM EST",
-        "homeScore": 0,
-        "awayScore": 0,
-        "winner": null
+        "completed": true,
+        "state": "post",
+        "detail": "Final",
+        "homeScore": 39,
+        "awayScore": 38,
+        "winner": "Arizona Cardinals"
       },
       {
         "id": "401873105",
@@ -3134,10 +3134,10 @@
         "home": "New England Patriots",
         "away": "Buffalo Bills",
         "completed": false,
-        "state": "pre",
-        "detail": "12/6 - 4:25 PM EST",
-        "homeScore": 0,
-        "awayScore": 0,
+        "state": "in",
+        "detail": "6:48 - 4th",
+        "homeScore": 26,
+        "awayScore": 24,
         "winner": null
       },
       {
@@ -3149,10 +3149,10 @@
         "home": "Minnesota Vikings",
         "away": "Carolina Panthers",
         "completed": false,
-        "state": "pre",
-        "detail": "12/6 - 4:25 PM EST",
-        "homeScore": 0,
-        "awayScore": 0,
+        "state": "in",
+        "detail": "6:34 - 4th",
+        "homeScore": 30,
+        "awayScore": 17,
         "winner": null
       },
       {
