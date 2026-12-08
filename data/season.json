@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "season": 2026,
-  "updatedAt": "2026-12-07T22:07:59.958Z",
+  "updatedAt": "2026-12-08T07:40:04.996Z",
   "source": "ESPN",
   "regularComplete": false,
-  "completedRegularGames": 192,
+  "completedRegularGames": 193,
   "complete": false,
   "teamRecords": [
     {
@@ -136,6 +136,14 @@
       "ties": 0
     },
     {
+      "id": "22",
+      "name": "Arizona Cardinals",
+      "conference": "NFC",
+      "wins": 4,
+      "losses": 9,
+      "ties": 0
+    },
+    {
       "id": "25",
       "name": "San Francisco 49ers",
       "conference": "NFC",
@@ -176,14 +184,6 @@
       "ties": 1
     },
     {
-      "id": "14",
-      "name": "Los Angeles Rams",
-      "conference": "NFC",
-      "wins": 7,
-      "losses": 5,
-      "ties": 0
-    },
-    {
       "id": "9",
       "name": "Green Bay Packers",
       "conference": "NFC",
@@ -195,7 +195,15 @@
       "id": "26",
       "name": "Seattle Seahawks",
       "conference": "NFC",
-      "wins": 6,
+      "wins": 7,
+      "losses": 5,
+      "ties": 0
+    },
+    {
+      "id": "14",
+      "name": "Los Angeles Rams",
+      "conference": "NFC",
+      "wins": 7,
       "losses": 5,
       "ties": 0
     },
@@ -220,7 +228,7 @@
       "name": "Dallas Cowboys",
       "conference": "NFC",
       "wins": 5,
-      "losses": 7,
+      "losses": 8,
       "ties": 0
     },
     {
@@ -237,14 +245,6 @@
       "conference": "NFC",
       "wins": 4,
       "losses": 8,
-      "ties": 0
-    },
-    {
-      "id": "22",
-      "name": "Arizona Cardinals",
-      "conference": "NFC",
-      "wins": 4,
-      "losses": 9,
       "ties": 0
     },
     {
@@ -3178,12 +3178,12 @@
         "round": 0,
         "home": "Seattle Seahawks",
         "away": "Dallas Cowboys",
-        "completed": false,
-        "state": "pre",
-        "detail": "12/7 - 8:15 PM EST",
-        "homeScore": 0,
-        "awayScore": 0,
-        "winner": null
+        "completed": true,
+        "state": "post",
+        "detail": "Final",
+        "homeScore": 36,
+        "awayScore": 10,
+        "winner": "Seattle Seahawks"
       }
     ],
     "Week 14": [
