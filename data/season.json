@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "season": 2026,
-  "updatedAt": "2026-12-10T08:16:39.751Z",
+  "updatedAt": "2026-12-11T02:00:08.252Z",
   "source": "ESPN",
   "regularComplete": false,
   "completedRegularGames": 193,
@@ -3196,8 +3196,8 @@
         "home": "New England Patriots",
         "away": "Minnesota Vikings",
         "completed": false,
-        "state": "pre",
-        "detail": "12/10 - 8:15 PM EST",
+        "state": "in",
+        "detail": "7:58 - 2nd",
         "homeScore": 0,
         "awayScore": 0,
         "winner": null
