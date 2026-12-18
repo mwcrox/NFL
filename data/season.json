@@ -1,26 +1,26 @@
 {
   "schemaVersion": 1,
   "season": 2026,
-  "updatedAt": "2026-12-18T02:16:59.767Z",
+  "updatedAt": "2026-12-18T08:48:07.410Z",
   "source": "ESPN",
   "regularComplete": false,
-  "completedRegularGames": 208,
+  "completedRegularGames": 209,
   "complete": false,
   "teamRecords": [
-    {
-      "id": "24",
-      "name": "Los Angeles Chargers",
-      "conference": "AFC",
-      "wins": 2,
-      "losses": 11,
-      "ties": 0
-    },
     {
       "id": "10",
       "name": "Tennessee Titans",
       "conference": "AFC",
       "wins": 2,
       "losses": 11,
+      "ties": 0
+    },
+    {
+      "id": "24",
+      "name": "Los Angeles Chargers",
+      "conference": "AFC",
+      "wins": 2,
+      "losses": 12,
       "ties": 0
     },
     {
@@ -139,7 +139,7 @@
       "id": "25",
       "name": "San Francisco 49ers",
       "conference": "NFC",
-      "wins": 12,
+      "wins": 13,
       "losses": 1,
       "ties": 0
     },
@@ -3422,12 +3422,12 @@
         "round": 0,
         "home": "Los Angeles Chargers",
         "away": "San Francisco 49ers",
-        "completed": false,
-        "state": "in",
-        "detail": "6:22 - 2nd",
-        "homeScore": 7,
-        "awayScore": 21,
-        "winner": null
+        "completed": true,
+        "state": "post",
+        "detail": "Final",
+        "homeScore": 21,
+        "awayScore": 31,
+        "winner": "San Francisco 49ers"
       },
       {
         "id": "401873125",
