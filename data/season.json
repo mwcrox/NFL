@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "season": 2026,
-  "updatedAt": "2026-12-19T19:49:36.568Z",
+  "updatedAt": "2026-12-19T22:59:41.003Z",
   "source": "ESPN",
   "regularComplete": false,
   "completedRegularGames": 209,
@@ -3438,10 +3438,10 @@
         "home": "Philadelphia Eagles",
         "away": "Seattle Seahawks",
         "completed": false,
-        "state": "pre",
-        "detail": "12/19 - 5:00 PM EST",
-        "homeScore": 0,
-        "awayScore": 0,
+        "state": "in",
+        "detail": "1:05 - 2nd",
+        "homeScore": 10,
+        "awayScore": 6,
         "winner": null
       },
       {
