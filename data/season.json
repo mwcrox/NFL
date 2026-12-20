@@ -1,12 +1,20 @@
 {
   "schemaVersion": 1,
   "season": 2026,
-  "updatedAt": "2026-12-20T01:54:32.205Z",
+  "updatedAt": "2026-12-20T08:05:09.370Z",
   "source": "ESPN",
   "regularComplete": false,
-  "completedRegularGames": 210,
+  "completedRegularGames": 211,
   "complete": false,
   "teamRecords": [
+    {
+      "id": "2",
+      "name": "Buffalo Bills",
+      "conference": "AFC",
+      "wins": 12,
+      "losses": 2,
+      "ties": 0
+    },
     {
       "id": "10",
       "name": "Tennessee Titans",
@@ -29,14 +37,6 @@
       "conference": "AFC",
       "wins": 1,
       "losses": 12,
-      "ties": 0
-    },
-    {
-      "id": "2",
-      "name": "Buffalo Bills",
-      "conference": "AFC",
-      "wins": 11,
-      "losses": 2,
       "ties": 0
     },
     {
@@ -180,7 +180,7 @@
       "name": "Chicago Bears",
       "conference": "NFC",
       "wins": 11,
-      "losses": 2,
+      "losses": 3,
       "ties": 0
     },
     {
@@ -3452,12 +3452,12 @@
         "round": 0,
         "home": "Buffalo Bills",
         "away": "Chicago Bears",
-        "completed": false,
-        "state": "in",
-        "detail": "2:10 - 1st",
-        "homeScore": 6,
-        "awayScore": 14,
-        "winner": null
+        "completed": true,
+        "state": "post",
+        "detail": "Final",
+        "homeScore": 34,
+        "awayScore": 28,
+        "winner": "Buffalo Bills"
       },
       {
         "id": "401873127",
@@ -4587,6 +4587,7 @@
   },
   "playoffBonus": {
     "wildcard": [
+      "Buffalo Bills",
       "San Francisco 49ers"
     ],
     "divisional": [],
