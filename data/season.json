@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "season": 2026,
-  "updatedAt": "2026-12-20T18:49:50.754Z",
+  "updatedAt": "2026-12-20T22:20:33.529Z",
   "source": "ESPN",
   "regularComplete": false,
-  "completedRegularGames": 211,
+  "completedRegularGames": 219,
   "complete": false,
   "teamRecords": [
     {
@@ -16,10 +16,34 @@
       "ties": 0
     },
     {
+      "id": "30",
+      "name": "Jacksonville Jaguars",
+      "conference": "AFC",
+      "wins": 10,
+      "losses": 4,
+      "ties": 0
+    },
+    {
+      "id": "33",
+      "name": "Baltimore Ravens",
+      "conference": "AFC",
+      "wins": 4,
+      "losses": 9,
+      "ties": 1
+    },
+    {
+      "id": "11",
+      "name": "Indianapolis Colts",
+      "conference": "AFC",
+      "wins": 4,
+      "losses": 10,
+      "ties": 0
+    },
+    {
       "id": "10",
       "name": "Tennessee Titans",
       "conference": "AFC",
-      "wins": 2,
+      "wins": 3,
       "losses": 11,
       "ties": 0
     },
@@ -36,7 +60,7 @@
       "name": "Miami Dolphins",
       "conference": "AFC",
       "wins": 1,
-      "losses": 12,
+      "losses": 13,
       "ties": 0
     },
     {
@@ -48,8 +72,8 @@
       "ties": 0
     },
     {
-      "id": "30",
-      "name": "Jacksonville Jaguars",
+      "id": "12",
+      "name": "Kansas City Chiefs",
       "conference": "AFC",
       "wins": 9,
       "losses": 4,
@@ -60,22 +84,6 @@
       "name": "Cincinnati Bengals",
       "conference": "AFC",
       "wins": 9,
-      "losses": 4,
-      "ties": 0
-    },
-    {
-      "id": "12",
-      "name": "Kansas City Chiefs",
-      "conference": "AFC",
-      "wins": 9,
-      "losses": 4,
-      "ties": 0
-    },
-    {
-      "id": "5",
-      "name": "Cleveland Browns",
-      "conference": "AFC",
-      "wins": 8,
       "losses": 5,
       "ties": 0
     },
@@ -85,6 +93,14 @@
       "conference": "AFC",
       "wins": 8,
       "losses": 5,
+      "ties": 1
+    },
+    {
+      "id": "5",
+      "name": "Cleveland Browns",
+      "conference": "AFC",
+      "wins": 8,
+      "losses": 6,
       "ties": 0
     },
     {
@@ -96,14 +112,6 @@
       "ties": 0
     },
     {
-      "id": "34",
-      "name": "Houston Texans",
-      "conference": "AFC",
-      "wins": 5,
-      "losses": 8,
-      "ties": 0
-    },
-    {
       "id": "13",
       "name": "Las Vegas Raiders",
       "conference": "AFC",
@@ -112,24 +120,16 @@
       "ties": 0
     },
     {
+      "id": "34",
+      "name": "Houston Texans",
+      "conference": "AFC",
+      "wins": 5,
+      "losses": 9,
+      "ties": 0
+    },
+    {
       "id": "20",
       "name": "New York Jets",
-      "conference": "AFC",
-      "wins": 4,
-      "losses": 9,
-      "ties": 0
-    },
-    {
-      "id": "33",
-      "name": "Baltimore Ravens",
-      "conference": "AFC",
-      "wins": 4,
-      "losses": 9,
-      "ties": 0
-    },
-    {
-      "id": "11",
-      "name": "Indianapolis Colts",
       "conference": "AFC",
       "wins": 4,
       "losses": 9,
@@ -144,6 +144,22 @@
       "ties": 0
     },
     {
+      "id": "29",
+      "name": "Carolina Panthers",
+      "conference": "NFC",
+      "wins": 8,
+      "losses": 6,
+      "ties": 0
+    },
+    {
+      "id": "27",
+      "name": "Tampa Bay Buccaneers",
+      "conference": "NFC",
+      "wins": 5,
+      "losses": 9,
+      "ties": 0
+    },
+    {
       "id": "22",
       "name": "Arizona Cardinals",
       "conference": "NFC",
@@ -152,18 +168,10 @@
       "ties": 0
     },
     {
-      "id": "21",
-      "name": "Philadelphia Eagles",
-      "conference": "NFC",
-      "wins": 4,
-      "losses": 10,
-      "ties": 0
-    },
-    {
       "id": "1",
       "name": "Atlanta Falcons",
       "conference": "NFC",
-      "wins": 3,
+      "wins": 4,
       "losses": 10,
       "ties": 0
     },
@@ -171,7 +179,15 @@
       "id": "18",
       "name": "New Orleans Saints",
       "conference": "NFC",
-      "wins": 3,
+      "wins": 4,
+      "losses": 10,
+      "ties": 0
+    },
+    {
+      "id": "21",
+      "name": "Philadelphia Eagles",
+      "conference": "NFC",
+      "wins": 4,
       "losses": 10,
       "ties": 0
     },
@@ -211,15 +227,15 @@
       "id": "19",
       "name": "New York Giants",
       "conference": "NFC",
-      "wins": 7,
+      "wins": 8,
       "losses": 5,
       "ties": 1
     },
     {
-      "id": "29",
-      "name": "Carolina Panthers",
+      "id": "9",
+      "name": "Green Bay Packers",
       "conference": "NFC",
-      "wins": 7,
+      "wins": 8,
       "losses": 6,
       "ties": 0
     },
@@ -232,28 +248,12 @@
       "ties": 0
     },
     {
-      "id": "9",
-      "name": "Green Bay Packers",
-      "conference": "NFC",
-      "wins": 7,
-      "losses": 6,
-      "ties": 0
-    },
-    {
       "id": "28",
       "name": "Washington Commanders",
       "conference": "NFC",
       "wins": 6,
-      "losses": 6,
+      "losses": 7,
       "ties": 1
-    },
-    {
-      "id": "27",
-      "name": "Tampa Bay Buccaneers",
-      "conference": "NFC",
-      "wins": 5,
-      "losses": 8,
-      "ties": 0
     },
     {
       "id": "6",
@@ -3467,12 +3467,12 @@
         "round": 0,
         "home": "Washington Commanders",
         "away": "Atlanta Falcons",
-        "completed": false,
-        "state": "in",
-        "detail": "9:31 - 2nd",
-        "homeScore": 0,
-        "awayScore": 0,
-        "winner": null
+        "completed": true,
+        "state": "post",
+        "detail": "Final",
+        "homeScore": 21,
+        "awayScore": 22,
+        "winner": "Atlanta Falcons"
       },
       {
         "id": "401873128",
@@ -3482,11 +3482,11 @@
         "round": 0,
         "home": "Pittsburgh Steelers",
         "away": "Baltimore Ravens",
-        "completed": false,
-        "state": "in",
-        "detail": "14:51 - 2nd",
-        "homeScore": 0,
-        "awayScore": 0,
+        "completed": true,
+        "state": "post",
+        "detail": "Final/OT",
+        "homeScore": 13,
+        "awayScore": 13,
         "winner": null
       },
       {
@@ -3497,12 +3497,12 @@
         "round": 0,
         "home": "Carolina Panthers",
         "away": "Cincinnati Bengals",
-        "completed": false,
-        "state": "in",
-        "detail": "13:05 - 2nd",
-        "homeScore": 17,
-        "awayScore": 7,
-        "winner": null
+        "completed": true,
+        "state": "post",
+        "detail": "Final",
+        "homeScore": 45,
+        "awayScore": 20,
+        "winner": "Carolina Panthers"
       },
       {
         "id": "401873130",
@@ -3512,12 +3512,12 @@
         "round": 0,
         "home": "New York Giants",
         "away": "Cleveland Browns",
-        "completed": false,
-        "state": "in",
-        "detail": "9:32 - 2nd",
-        "homeScore": 0,
-        "awayScore": 3,
-        "winner": null
+        "completed": true,
+        "state": "post",
+        "detail": "Final",
+        "homeScore": 21,
+        "awayScore": 13,
+        "winner": "New York Giants"
       },
       {
         "id": "401873131",
@@ -3527,12 +3527,12 @@
         "round": 0,
         "home": "Tennessee Titans",
         "away": "Indianapolis Colts",
-        "completed": false,
-        "state": "in",
-        "detail": "15:00 - 2nd",
-        "homeScore": 14,
-        "awayScore": 0,
-        "winner": null
+        "completed": true,
+        "state": "post",
+        "detail": "Final",
+        "homeScore": 20,
+        "awayScore": 14,
+        "winner": "Tennessee Titans"
       },
       {
         "id": "401873132",
@@ -3542,12 +3542,12 @@
         "round": 0,
         "home": "Houston Texans",
         "away": "Jacksonville Jaguars",
-        "completed": false,
-        "state": "in",
-        "detail": "14:06 - 2nd",
-        "homeScore": 0,
-        "awayScore": 3,
-        "winner": null
+        "completed": true,
+        "state": "post",
+        "detail": "Final",
+        "homeScore": 10,
+        "awayScore": 16,
+        "winner": "Jacksonville Jaguars"
       },
       {
         "id": "401873133",
@@ -3557,12 +3557,12 @@
         "round": 0,
         "home": "Green Bay Packers",
         "away": "Miami Dolphins",
-        "completed": false,
-        "state": "in",
-        "detail": "10:45 - 2nd",
-        "homeScore": 7,
-        "awayScore": 0,
-        "winner": null
+        "completed": true,
+        "state": "post",
+        "detail": "Final",
+        "homeScore": 28,
+        "awayScore": 7,
+        "winner": "Green Bay Packers"
       },
       {
         "id": "401873134",
@@ -3572,12 +3572,12 @@
         "round": 0,
         "home": "Tampa Bay Buccaneers",
         "away": "New Orleans Saints",
-        "completed": false,
-        "state": "in",
-        "detail": "13:27 - 2nd",
-        "homeScore": 7,
-        "awayScore": 3,
-        "winner": null
+        "completed": true,
+        "state": "post",
+        "detail": "Final",
+        "homeScore": 20,
+        "awayScore": 32,
+        "winner": "New Orleans Saints"
       },
       {
         "id": "401873135",
@@ -3588,10 +3588,10 @@
         "home": "Arizona Cardinals",
         "away": "New York Jets",
         "completed": false,
-        "state": "pre",
-        "detail": "12/20 - 4:05 PM EST",
+        "state": "in",
+        "detail": "2:00 - 2nd",
         "homeScore": 0,
-        "awayScore": 0,
+        "awayScore": 17,
         "winner": null
       },
       {
@@ -3603,10 +3603,10 @@
         "home": "Los Angeles Rams",
         "away": "Dallas Cowboys",
         "completed": false,
-        "state": "pre",
-        "detail": "12/20 - 4:25 PM EST",
-        "homeScore": 0,
-        "awayScore": 0,
+        "state": "in",
+        "detail": "5:02 - 2nd",
+        "homeScore": 7,
+        "awayScore": 6,
         "winner": null
       },
       {
@@ -3618,10 +3618,10 @@
         "home": "Las Vegas Raiders",
         "away": "Denver Broncos",
         "completed": false,
-        "state": "pre",
-        "detail": "12/20 - 4:25 PM EST",
-        "homeScore": 0,
-        "awayScore": 0,
+        "state": "in",
+        "detail": "8:07 - 2nd",
+        "homeScore": 10,
+        "awayScore": 10,
         "winner": null
       },
       {
@@ -4588,6 +4588,8 @@
   "playoffBonus": {
     "wildcard": [
       "Buffalo Bills",
+      "Carolina Panthers",
+      "Jacksonville Jaguars",
       "San Francisco 49ers"
     ],
     "divisional": [],
