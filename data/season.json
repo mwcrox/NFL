@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "season": 2026,
-  "updatedAt": "2026-12-19T22:59:41.003Z",
+  "updatedAt": "2026-12-20T01:54:32.205Z",
   "source": "ESPN",
   "regularComplete": false,
-  "completedRegularGames": 209,
+  "completedRegularGames": 210,
   "complete": false,
   "teamRecords": [
     {
@@ -152,6 +152,14 @@
       "ties": 0
     },
     {
+      "id": "21",
+      "name": "Philadelphia Eagles",
+      "conference": "NFC",
+      "wins": 4,
+      "losses": 10,
+      "ties": 0
+    },
+    {
       "id": "1",
       "name": "Atlanta Falcons",
       "conference": "NFC",
@@ -195,7 +203,7 @@
       "id": "26",
       "name": "Seattle Seahawks",
       "conference": "NFC",
-      "wins": 8,
+      "wins": 9,
       "losses": 5,
       "ties": 0
     },
@@ -253,14 +261,6 @@
       "conference": "NFC",
       "wins": 5,
       "losses": 8,
-      "ties": 0
-    },
-    {
-      "id": "21",
-      "name": "Philadelphia Eagles",
-      "conference": "NFC",
-      "wins": 4,
-      "losses": 9,
       "ties": 0
     }
   ],
@@ -3437,12 +3437,12 @@
         "round": 0,
         "home": "Philadelphia Eagles",
         "away": "Seattle Seahawks",
-        "completed": false,
-        "state": "in",
-        "detail": "1:05 - 2nd",
-        "homeScore": 10,
-        "awayScore": 6,
-        "winner": null
+        "completed": true,
+        "state": "post",
+        "detail": "Final",
+        "homeScore": 17,
+        "awayScore": 25,
+        "winner": "Seattle Seahawks"
       },
       {
         "id": "401873126",
@@ -3453,10 +3453,10 @@
         "home": "Buffalo Bills",
         "away": "Chicago Bears",
         "completed": false,
-        "state": "pre",
-        "detail": "12/19 - 8:20 PM EST",
-        "homeScore": 0,
-        "awayScore": 0,
+        "state": "in",
+        "detail": "2:10 - 1st",
+        "homeScore": 6,
+        "awayScore": 14,
         "winner": null
       },
       {
