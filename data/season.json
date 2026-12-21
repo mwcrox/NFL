@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "season": 2026,
-  "updatedAt": "2026-12-20T22:20:33.529Z",
+  "updatedAt": "2026-12-21T01:33:46.901Z",
   "source": "ESPN",
   "regularComplete": false,
-  "completedRegularGames": 219,
+  "completedRegularGames": 222,
   "complete": false,
   "teamRecords": [
     {
@@ -67,7 +67,7 @@
       "id": "7",
       "name": "Denver Broncos",
       "conference": "AFC",
-      "wins": 10,
+      "wins": 11,
       "losses": 3,
       "ties": 0
     },
@@ -112,16 +112,16 @@
       "ties": 0
     },
     {
-      "id": "13",
-      "name": "Las Vegas Raiders",
+      "id": "34",
+      "name": "Houston Texans",
       "conference": "AFC",
       "wins": 5,
-      "losses": 8,
+      "losses": 9,
       "ties": 0
     },
     {
-      "id": "34",
-      "name": "Houston Texans",
+      "id": "13",
+      "name": "Las Vegas Raiders",
       "conference": "AFC",
       "wins": 5,
       "losses": 9,
@@ -131,7 +131,7 @@
       "id": "20",
       "name": "New York Jets",
       "conference": "AFC",
-      "wins": 4,
+      "wins": 5,
       "losses": 9,
       "ties": 0
     },
@@ -160,16 +160,24 @@
       "ties": 0
     },
     {
-      "id": "22",
-      "name": "Arizona Cardinals",
+      "id": "6",
+      "name": "Dallas Cowboys",
       "conference": "NFC",
-      "wins": 4,
+      "wins": 5,
       "losses": 9,
       "ties": 0
     },
     {
       "id": "1",
       "name": "Atlanta Falcons",
+      "conference": "NFC",
+      "wins": 4,
+      "losses": 10,
+      "ties": 0
+    },
+    {
+      "id": "22",
+      "name": "Arizona Cardinals",
       "conference": "NFC",
       "wins": 4,
       "losses": 10,
@@ -232,18 +240,18 @@
       "ties": 1
     },
     {
-      "id": "9",
-      "name": "Green Bay Packers",
+      "id": "14",
+      "name": "Los Angeles Rams",
       "conference": "NFC",
       "wins": 8,
       "losses": 6,
       "ties": 0
     },
     {
-      "id": "14",
-      "name": "Los Angeles Rams",
+      "id": "9",
+      "name": "Green Bay Packers",
       "conference": "NFC",
-      "wins": 7,
+      "wins": 8,
       "losses": 6,
       "ties": 0
     },
@@ -254,14 +262,6 @@
       "wins": 6,
       "losses": 7,
       "ties": 1
-    },
-    {
-      "id": "6",
-      "name": "Dallas Cowboys",
-      "conference": "NFC",
-      "wins": 5,
-      "losses": 8,
-      "ties": 0
     }
   ],
   "schedule": {
@@ -3587,12 +3587,12 @@
         "round": 0,
         "home": "Arizona Cardinals",
         "away": "New York Jets",
-        "completed": false,
-        "state": "in",
-        "detail": "2:00 - 2nd",
-        "homeScore": 0,
-        "awayScore": 17,
-        "winner": null
+        "completed": true,
+        "state": "post",
+        "detail": "Final",
+        "homeScore": 14,
+        "awayScore": 35,
+        "winner": "New York Jets"
       },
       {
         "id": "401873136",
@@ -3602,12 +3602,12 @@
         "round": 0,
         "home": "Los Angeles Rams",
         "away": "Dallas Cowboys",
-        "completed": false,
-        "state": "in",
-        "detail": "5:02 - 2nd",
-        "homeScore": 7,
-        "awayScore": 6,
-        "winner": null
+        "completed": true,
+        "state": "post",
+        "detail": "Final",
+        "homeScore": 30,
+        "awayScore": 23,
+        "winner": "Los Angeles Rams"
       },
       {
         "id": "401873137",
@@ -3617,12 +3617,12 @@
         "round": 0,
         "home": "Las Vegas Raiders",
         "away": "Denver Broncos",
-        "completed": false,
-        "state": "in",
-        "detail": "8:07 - 2nd",
-        "homeScore": 10,
-        "awayScore": 10,
-        "winner": null
+        "completed": true,
+        "state": "post",
+        "detail": "Final",
+        "homeScore": 30,
+        "awayScore": 31,
+        "winner": "Denver Broncos"
       },
       {
         "id": "401873138",
@@ -3633,10 +3633,10 @@
         "home": "Minnesota Vikings",
         "away": "Detroit Lions",
         "completed": false,
-        "state": "pre",
-        "detail": "12/20 - 8:20 PM EST",
+        "state": "in",
+        "detail": "8:27 - 1st",
         "homeScore": 0,
-        "awayScore": 0,
+        "awayScore": 3,
         "winner": null
       },
       {
