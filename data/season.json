@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "season": 2026,
-  "updatedAt": "2026-12-21T01:33:46.901Z",
+  "updatedAt": "2026-12-21T07:54:28.649Z",
   "source": "ESPN",
   "regularComplete": false,
-  "completedRegularGames": 222,
+  "completedRegularGames": 223,
   "complete": false,
   "teamRecords": [
     {
@@ -211,7 +211,7 @@
       "id": "8",
       "name": "Detroit Lions",
       "conference": "NFC",
-      "wins": 10,
+      "wins": 11,
       "losses": 3,
       "ties": 0
     },
@@ -220,7 +220,7 @@
       "name": "Minnesota Vikings",
       "conference": "NFC",
       "wins": 10,
-      "losses": 3,
+      "losses": 4,
       "ties": 0
     },
     {
@@ -3632,12 +3632,12 @@
         "round": 0,
         "home": "Minnesota Vikings",
         "away": "Detroit Lions",
-        "completed": false,
-        "state": "in",
-        "detail": "8:27 - 1st",
-        "homeScore": 0,
-        "awayScore": 3,
-        "winner": null
+        "completed": true,
+        "state": "post",
+        "detail": "Final",
+        "homeScore": 24,
+        "awayScore": 27,
+        "winner": "Detroit Lions"
       },
       {
         "id": "401873139",
