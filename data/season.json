@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "season": 2026,
-  "updatedAt": "2026-12-25T01:49:53.169Z",
+  "updatedAt": "2026-12-25T08:58:26.152Z",
   "source": "ESPN",
   "regularComplete": false,
-  "completedRegularGames": 224,
+  "completedRegularGames": 225,
   "complete": false,
   "teamRecords": [
     {
@@ -27,7 +27,7 @@
       "id": "34",
       "name": "Houston Texans",
       "conference": "AFC",
-      "wins": 5,
+      "wins": 6,
       "losses": 9,
       "ties": 0
     },
@@ -196,7 +196,7 @@
       "name": "Philadelphia Eagles",
       "conference": "NFC",
       "wins": 4,
-      "losses": 10,
+      "losses": 11,
       "ties": 0
     },
     {
@@ -3664,12 +3664,12 @@
         "round": 0,
         "home": "Philadelphia Eagles",
         "away": "Houston Texans",
-        "completed": false,
-        "state": "in",
-        "detail": "15:00 - 2nd",
-        "homeScore": 0,
-        "awayScore": 7,
-        "winner": null
+        "completed": true,
+        "state": "post",
+        "detail": "Final",
+        "homeScore": 13,
+        "awayScore": 17,
+        "winner": "Houston Texans"
       },
       {
         "id": "401873141",
