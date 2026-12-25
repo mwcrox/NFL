@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "season": 2026,
-  "updatedAt": "2026-12-24T21:33:08.862Z",
+  "updatedAt": "2026-12-25T01:49:53.169Z",
   "source": "ESPN",
   "regularComplete": false,
   "completedRegularGames": 224,
@@ -3665,10 +3665,10 @@
         "home": "Philadelphia Eagles",
         "away": "Houston Texans",
         "completed": false,
-        "state": "pre",
-        "detail": "12/24 - 8:15 PM EST",
+        "state": "in",
+        "detail": "15:00 - 2nd",
         "homeScore": 0,
-        "awayScore": 0,
+        "awayScore": 7,
         "winner": null
       },
       {
