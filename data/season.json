@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "season": 2026,
-  "updatedAt": "2026-12-25T16:33:27.007Z",
+  "updatedAt": "2026-12-25T21:36:30.187Z",
   "source": "ESPN",
   "regularComplete": false,
-  "completedRegularGames": 225,
+  "completedRegularGames": 226,
   "complete": false,
   "teamRecords": [
     {
@@ -152,6 +152,22 @@
       "ties": 0
     },
     {
+      "id": "3",
+      "name": "Chicago Bears",
+      "conference": "NFC",
+      "wins": 12,
+      "losses": 3,
+      "ties": 0
+    },
+    {
+      "id": "8",
+      "name": "Detroit Lions",
+      "conference": "NFC",
+      "wins": 11,
+      "losses": 3,
+      "ties": 0
+    },
+    {
       "id": "27",
       "name": "Tampa Bay Buccaneers",
       "conference": "NFC",
@@ -200,22 +216,6 @@
       "ties": 0
     },
     {
-      "id": "3",
-      "name": "Chicago Bears",
-      "conference": "NFC",
-      "wins": 11,
-      "losses": 3,
-      "ties": 0
-    },
-    {
-      "id": "8",
-      "name": "Detroit Lions",
-      "conference": "NFC",
-      "wins": 11,
-      "losses": 3,
-      "ties": 0
-    },
-    {
       "id": "16",
       "name": "Minnesota Vikings",
       "conference": "NFC",
@@ -252,7 +252,7 @@
       "name": "Green Bay Packers",
       "conference": "NFC",
       "wins": 8,
-      "losses": 6,
+      "losses": 7,
       "ties": 0
     },
     {
@@ -3679,12 +3679,12 @@
         "round": 0,
         "home": "Chicago Bears",
         "away": "Green Bay Packers",
-        "completed": false,
-        "state": "pre",
-        "detail": "12/25 - 1:00 PM EST",
-        "homeScore": 0,
-        "awayScore": 0,
-        "winner": null
+        "completed": true,
+        "state": "post",
+        "detail": "Final",
+        "homeScore": 21,
+        "awayScore": 19,
+        "winner": "Chicago Bears"
       },
       {
         "id": "401873142",
@@ -4589,6 +4589,8 @@
     "wildcard": [
       "Buffalo Bills",
       "Carolina Panthers",
+      "Chicago Bears",
+      "Detroit Lions",
       "Jacksonville Jaguars",
       "San Francisco 49ers"
     ],
