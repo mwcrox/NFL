@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "season": 2026,
-  "updatedAt": "2026-12-26T01:46:13.818Z",
+  "updatedAt": "2026-12-26T08:37:25.481Z",
   "source": "ESPN",
   "regularComplete": false,
-  "completedRegularGames": 227,
+  "completedRegularGames": 228,
   "complete": false,
   "teamRecords": [
     {
@@ -227,7 +227,7 @@
       "id": "26",
       "name": "Seattle Seahawks",
       "conference": "NFC",
-      "wins": 9,
+      "wins": 10,
       "losses": 5,
       "ties": 0
     },
@@ -244,7 +244,7 @@
       "name": "Los Angeles Rams",
       "conference": "NFC",
       "wins": 8,
-      "losses": 6,
+      "losses": 7,
       "ties": 0
     },
     {
@@ -3709,12 +3709,12 @@
         "round": 0,
         "home": "Seattle Seahawks",
         "away": "Los Angeles Rams",
-        "completed": false,
-        "state": "in",
-        "detail": "1:09 - 1st",
-        "homeScore": 3,
-        "awayScore": 7,
-        "winner": null
+        "completed": true,
+        "state": "post",
+        "detail": "Final",
+        "homeScore": 20,
+        "awayScore": 13,
+        "winner": "Seattle Seahawks"
       },
       {
         "id": "401873145",
