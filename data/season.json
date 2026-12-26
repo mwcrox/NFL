@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "season": 2026,
-  "updatedAt": "2026-12-25T21:36:30.187Z",
+  "updatedAt": "2026-12-26T01:46:13.818Z",
   "source": "ESPN",
   "regularComplete": false,
-  "completedRegularGames": 226,
+  "completedRegularGames": 227,
   "complete": false,
   "teamRecords": [
     {
       "id": "2",
       "name": "Buffalo Bills",
       "conference": "AFC",
-      "wins": 12,
+      "wins": 13,
       "losses": 2,
       "ties": 0
     },
@@ -92,7 +92,7 @@
       "name": "Denver Broncos",
       "conference": "AFC",
       "wins": 11,
-      "losses": 3,
+      "losses": 4,
       "ties": 0
     },
     {
@@ -3694,12 +3694,12 @@
         "round": 0,
         "home": "Denver Broncos",
         "away": "Buffalo Bills",
-        "completed": false,
-        "state": "pre",
-        "detail": "12/25 - 4:30 PM EST",
-        "homeScore": 0,
-        "awayScore": 0,
-        "winner": null
+        "completed": true,
+        "state": "post",
+        "detail": "Final",
+        "homeScore": 20,
+        "awayScore": 24,
+        "winner": "Buffalo Bills"
       },
       {
         "id": "401873143",
@@ -3710,10 +3710,10 @@
         "home": "Seattle Seahawks",
         "away": "Los Angeles Rams",
         "completed": false,
-        "state": "pre",
-        "detail": "12/25 - 8:15 PM EST",
-        "homeScore": 0,
-        "awayScore": 0,
+        "state": "in",
+        "detail": "1:09 - 1st",
+        "homeScore": 3,
+        "awayScore": 7,
         "winner": null
       },
       {
