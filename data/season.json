@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "season": 2026,
-  "updatedAt": "2026-12-26T19:42:40.499Z",
+  "updatedAt": "2026-12-26T23:04:39.890Z",
   "source": "ESPN",
   "regularComplete": false,
   "completedRegularGames": 228,
@@ -3725,10 +3725,10 @@
         "home": "Indianapolis Colts",
         "away": "Cincinnati Bengals",
         "completed": false,
-        "state": "pre",
-        "detail": "12/26 - 4:30 PM EST",
-        "homeScore": 0,
-        "awayScore": 0,
+        "state": "in",
+        "detail": "Halftime",
+        "homeScore": 16,
+        "awayScore": 20,
         "winner": null
       },
       {
