@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "season": 2026,
-  "updatedAt": "2026-12-27T02:32:48.950Z",
+  "updatedAt": "2026-12-27T09:27:01.388Z",
   "source": "ESPN",
   "regularComplete": false,
-  "completedRegularGames": 229,
+  "completedRegularGames": 230,
   "complete": false,
   "teamRecords": [
     {
@@ -220,7 +220,7 @@
       "name": "Minnesota Vikings",
       "conference": "NFC",
       "wins": 10,
-      "losses": 4,
+      "losses": 5,
       "ties": 0
     },
     {
@@ -259,7 +259,7 @@
       "id": "28",
       "name": "Washington Commanders",
       "conference": "NFC",
-      "wins": 6,
+      "wins": 7,
       "losses": 7,
       "ties": 1
     }
@@ -3739,12 +3739,12 @@
         "round": 0,
         "home": "Minnesota Vikings",
         "away": "Washington Commanders",
-        "completed": false,
-        "state": "in",
-        "detail": "Halftime",
+        "completed": true,
+        "state": "post",
+        "detail": "Final",
         "homeScore": 10,
-        "awayScore": 3,
-        "winner": null
+        "awayScore": 17,
+        "winner": "Washington Commanders"
       },
       {
         "id": "401873144",
