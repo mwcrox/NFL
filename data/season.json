@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "season": 2026,
-  "updatedAt": "2026-12-27T16:38:07.923Z",
+  "updatedAt": "2026-12-27T21:01:01.709Z",
   "source": "ESPN",
   "regularComplete": false,
-  "completedRegularGames": 230,
+  "completedRegularGames": 231,
   "complete": false,
   "teamRecords": [
     {
@@ -24,6 +24,14 @@
       "ties": 0
     },
     {
+      "id": "20",
+      "name": "New York Jets",
+      "conference": "AFC",
+      "wins": 6,
+      "losses": 9,
+      "ties": 0
+    },
+    {
       "id": "34",
       "name": "Houston Texans",
       "conference": "AFC",
@@ -34,14 +42,6 @@
     {
       "id": "13",
       "name": "Las Vegas Raiders",
-      "conference": "AFC",
-      "wins": 5,
-      "losses": 9,
-      "ties": 0
-    },
-    {
-      "id": "20",
-      "name": "New York Jets",
       "conference": "AFC",
       "wins": 5,
       "losses": 9,
@@ -120,19 +120,19 @@
       "ties": 1
     },
     {
-      "id": "17",
-      "name": "New England Patriots",
+      "id": "5",
+      "name": "Cleveland Browns",
       "conference": "AFC",
       "wins": 8,
       "losses": 6,
       "ties": 0
     },
     {
-      "id": "5",
-      "name": "Cleveland Browns",
+      "id": "17",
+      "name": "New England Patriots",
       "conference": "AFC",
       "wins": 8,
-      "losses": 6,
+      "losses": 7,
       "ties": 0
     },
     {
@@ -3755,10 +3755,10 @@
         "home": "Pittsburgh Steelers",
         "away": "Carolina Panthers",
         "completed": false,
-        "state": "pre",
-        "detail": "12/27 - 1:00 PM EST",
-        "homeScore": 0,
-        "awayScore": 0,
+        "state": "in",
+        "detail": "2:32 - 4th",
+        "homeScore": 6,
+        "awayScore": 16,
         "winner": null
       },
       {
@@ -3770,10 +3770,10 @@
         "home": "Atlanta Falcons",
         "away": "Tampa Bay Buccaneers",
         "completed": false,
-        "state": "pre",
-        "detail": "12/27 - 1:00 PM EST",
-        "homeScore": 0,
-        "awayScore": 0,
+        "state": "in",
+        "detail": "2:00 - 4th",
+        "homeScore": 9,
+        "awayScore": 26,
         "winner": null
       },
       {
@@ -3785,10 +3785,10 @@
         "home": "New Orleans Saints",
         "away": "Arizona Cardinals",
         "completed": false,
-        "state": "pre",
-        "detail": "12/27 - 1:00 PM EST",
-        "homeScore": 0,
-        "awayScore": 0,
+        "state": "in",
+        "detail": "2:55 - 4th",
+        "homeScore": 41,
+        "awayScore": 16,
         "winner": null
       },
       {
@@ -3800,10 +3800,10 @@
         "home": "Baltimore Ravens",
         "away": "Cleveland Browns",
         "completed": false,
-        "state": "pre",
-        "detail": "12/27 - 1:00 PM EST",
-        "homeScore": 0,
-        "awayScore": 0,
+        "state": "in",
+        "detail": "1:31 - 4th",
+        "homeScore": 20,
+        "awayScore": 20,
         "winner": null
       },
       {
@@ -3815,10 +3815,10 @@
         "home": "Miami Dolphins",
         "away": "Los Angeles Chargers",
         "completed": false,
-        "state": "pre",
-        "detail": "12/27 - 1:00 PM EST",
-        "homeScore": 0,
-        "awayScore": 0,
+        "state": "in",
+        "detail": "1:35 - 4th",
+        "homeScore": 20,
+        "awayScore": 22,
         "winner": null
       },
       {
@@ -3829,12 +3829,12 @@
         "round": 0,
         "home": "New York Jets",
         "away": "New England Patriots",
-        "completed": false,
-        "state": "pre",
-        "detail": "12/27 - 1:00 PM EST",
-        "homeScore": 0,
+        "completed": true,
+        "state": "post",
+        "detail": "Final",
+        "homeScore": 34,
         "awayScore": 0,
-        "winner": null
+        "winner": "New York Jets"
       },
       {
         "id": "401873152",
