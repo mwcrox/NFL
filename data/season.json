@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "season": 2026,
-  "updatedAt": "2026-12-26T23:04:39.890Z",
+  "updatedAt": "2026-12-27T02:32:48.950Z",
   "source": "ESPN",
   "regularComplete": false,
-  "completedRegularGames": 228,
+  "completedRegularGames": 229,
   "complete": false,
   "teamRecords": [
     {
@@ -60,7 +60,7 @@
       "name": "Indianapolis Colts",
       "conference": "AFC",
       "wins": 4,
-      "losses": 10,
+      "losses": 11,
       "ties": 0
     },
     {
@@ -99,7 +99,7 @@
       "id": "4",
       "name": "Cincinnati Bengals",
       "conference": "AFC",
-      "wins": 9,
+      "wins": 10,
       "losses": 5,
       "ties": 0
     },
@@ -3724,12 +3724,12 @@
         "round": 0,
         "home": "Indianapolis Colts",
         "away": "Cincinnati Bengals",
-        "completed": false,
-        "state": "in",
-        "detail": "Halftime",
-        "homeScore": 16,
-        "awayScore": 20,
-        "winner": null
+        "completed": true,
+        "state": "post",
+        "detail": "Final",
+        "homeScore": 23,
+        "awayScore": 41,
+        "winner": "Cincinnati Bengals"
       },
       {
         "id": "401873147",
@@ -3740,10 +3740,10 @@
         "home": "Minnesota Vikings",
         "away": "Washington Commanders",
         "completed": false,
-        "state": "pre",
-        "detail": "12/26 - 8:00 PM EST",
-        "homeScore": 0,
-        "awayScore": 0,
+        "state": "in",
+        "detail": "Halftime",
+        "homeScore": 10,
+        "awayScore": 3,
         "winner": null
       },
       {
