@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "season": 2026,
-  "updatedAt": "2026-12-28T01:02:57.149Z",
+  "updatedAt": "2026-12-28T08:03:48.152Z",
   "source": "ESPN",
   "regularComplete": false,
-  "completedRegularGames": 238,
+  "completedRegularGames": 239,
   "complete": false,
   "teamRecords": [
     {
@@ -19,7 +19,7 @@
       "id": "30",
       "name": "Jacksonville Jaguars",
       "conference": "AFC",
-      "wins": 10,
+      "wins": 11,
       "losses": 4,
       "ties": 0
     },
@@ -176,16 +176,16 @@
       "ties": 0
     },
     {
-      "id": "6",
-      "name": "Dallas Cowboys",
+      "id": "18",
+      "name": "New Orleans Saints",
       "conference": "NFC",
       "wins": 5,
-      "losses": 9,
+      "losses": 10,
       "ties": 0
     },
     {
-      "id": "18",
-      "name": "New Orleans Saints",
+      "id": "6",
+      "name": "Dallas Cowboys",
       "conference": "NFC",
       "wins": 5,
       "losses": 10,
@@ -3874,12 +3874,12 @@
         "round": 0,
         "home": "Dallas Cowboys",
         "away": "Jacksonville Jaguars",
-        "completed": false,
-        "state": "pre",
-        "detail": "12/27 - 8:20 PM EST",
-        "homeScore": 0,
-        "awayScore": 0,
-        "winner": null
+        "completed": true,
+        "state": "post",
+        "detail": "Final",
+        "homeScore": 24,
+        "awayScore": 30,
+        "winner": "Jacksonville Jaguars"
       },
       {
         "id": "401873155",
