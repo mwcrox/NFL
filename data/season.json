@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "season": 2026,
-  "updatedAt": "2026-12-29T02:23:20.304Z",
+  "updatedAt": "2026-12-29T10:01:08.584Z",
   "source": "ESPN",
   "regularComplete": false,
-  "completedRegularGames": 239,
+  "completedRegularGames": 240,
   "complete": false,
   "teamRecords": [
     {
@@ -163,7 +163,7 @@
       "id": "8",
       "name": "Detroit Lions",
       "conference": "NFC",
-      "wins": 11,
+      "wins": 12,
       "losses": 3,
       "ties": 0
     },
@@ -236,7 +236,7 @@
       "name": "New York Giants",
       "conference": "NFC",
       "wins": 8,
-      "losses": 5,
+      "losses": 6,
       "ties": 1
     },
     {
@@ -3889,12 +3889,12 @@
         "round": 0,
         "home": "Detroit Lions",
         "away": "New York Giants",
-        "completed": false,
-        "state": "in",
-        "detail": "3:58 - 2nd",
-        "homeScore": 7,
-        "awayScore": 0,
-        "winner": null
+        "completed": true,
+        "state": "post",
+        "detail": "Final",
+        "homeScore": 17,
+        "awayScore": 10,
+        "winner": "Detroit Lions"
       }
     ],
     "Week 17": [
