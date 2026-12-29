@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "season": 2026,
-  "updatedAt": "2026-12-28T18:58:50.291Z",
+  "updatedAt": "2026-12-29T02:23:20.304Z",
   "source": "ESPN",
   "regularComplete": false,
   "completedRegularGames": 239,
@@ -3890,9 +3890,9 @@
         "home": "Detroit Lions",
         "away": "New York Giants",
         "completed": false,
-        "state": "pre",
-        "detail": "12/28 - 8:15 PM EST",
-        "homeScore": 0,
+        "state": "in",
+        "detail": "3:58 - 2nd",
+        "homeScore": 7,
         "awayScore": 0,
         "winner": null
       }
