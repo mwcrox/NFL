@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "season": 2026,
-  "updatedAt": "2027-01-01T02:42:50.916Z",
+  "updatedAt": "2027-01-01T10:18:21.984Z",
   "source": "ESPN",
   "regularComplete": false,
-  "completedRegularGames": 240,
+  "completedRegularGames": 241,
   "complete": false,
   "teamRecords": [
     {
@@ -21,6 +21,14 @@
       "conference": "AFC",
       "wins": 11,
       "losses": 4,
+      "ties": 0
+    },
+    {
+      "id": "4",
+      "name": "Cincinnati Bengals",
+      "conference": "AFC",
+      "wins": 11,
+      "losses": 5,
       "ties": 0
     },
     {
@@ -60,7 +68,7 @@
       "name": "Baltimore Ravens",
       "conference": "AFC",
       "wins": 5,
-      "losses": 9,
+      "losses": 10,
       "ties": 1
     },
     {
@@ -93,14 +101,6 @@
       "conference": "AFC",
       "wins": 1,
       "losses": 14,
-      "ties": 0
-    },
-    {
-      "id": "4",
-      "name": "Cincinnati Bengals",
-      "conference": "AFC",
-      "wins": 10,
-      "losses": 5,
       "ties": 0
     },
     {
@@ -3906,12 +3906,12 @@
         "round": 0,
         "home": "Cincinnati Bengals",
         "away": "Baltimore Ravens",
-        "completed": false,
-        "state": "in",
-        "detail": "0:07 - 2nd",
-        "homeScore": 17,
-        "awayScore": 17,
-        "winner": null
+        "completed": true,
+        "state": "post",
+        "detail": "Final/OT",
+        "homeScore": 37,
+        "awayScore": 30,
+        "winner": "Cincinnati Bengals"
       },
       {
         "id": "401873160",
@@ -4590,6 +4590,7 @@
       "Buffalo Bills",
       "Carolina Panthers",
       "Chicago Bears",
+      "Cincinnati Bengals",
       "Denver Broncos",
       "Detroit Lions",
       "Jacksonville Jaguars",
